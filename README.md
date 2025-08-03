@@ -65,7 +65,7 @@ npm install
 ```
 
 ## Screenshot 
-![Dashboard](img/54d57d87f7fd99d604ab0fb6fb5485d1.jpg)
+![Dashboard](picture.png/Top-Private-Schools-in-Karachi.jpg)
 
 ## 🔧 Usage 
 To run the server in development mode:
@@ -110,7 +110,7 @@ npm test        # Run test cases
 
 
 ## 👥 Contributors
-![@Molika207](hps://contrib.rocks/image?repo=Molika207/Readme)
+![@seyla01](hps://contrib.rocks/image?repo=Molika207/Readme)
 
 
 ## 📄 License
